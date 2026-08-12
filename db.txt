@@ -1,0 +1,47 @@
+1.Create student
+ -unique id
+ -name
+ -email
+     .prevent duplicate email
+ -age
+ -course
+ -marks
+
+2. display all student
+3.find student
+  -by id
+
+4.update 
+ -by id
+    .name
+    .email
+    .age
+    .course
+    .marks
+
+5. Delete
+  -by id
+  -show success/error
+
+5. Search 
+-name
+-email
+-course
+
+6. Filter student
+-by course & result
+      .pass 
+      .fail
+7.Student statistics
+-total student
+-average marks
+-highest marks
+-lowest marks
+-passed Student
+-failed student
+
+8.sort student
+ -by marks
+ -by names
+ .ascending
+ .descending
